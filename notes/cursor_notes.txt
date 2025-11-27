@@ -1,0 +1,23 @@
+I've set up a minimal scaffold for your Kuramoto oscillator learning project:
+
+What's there:
+- README.md — A phased learning plan from single oscillator → full Kuramoto model → order parameter → neural computing applications. Includes the core equation and context on why this matters for non-von Neumann computing.
+- kuramoto.py — A skeleton KuramotoModel class with TODO markers where you'll implement:
+- Phase/frequency initialization
+    - The coupling derivative (the core equation)
+    - Time-stepping
+    - Order parameter calculation
+- visualize.py — Basic helpers for plotting phases on a unit circle and order parameter over time. Enough to get started, with room for you to add animations.
+
+- experiments/ and notes/ — Empty directories for organizing your work
+
+- requirements.txt — Just numpy and matplotlib
+
+
+Suggested first steps:
+1. Fill in the __init__ method — random initial phases, Gaussian-distributed natural frequencies
+2. Implement compute_derivative — this is where the magic happens
+3. Get a simple Euler integrator working in step()
+4. Watch what happens as you vary K from 0 → 5
+
+The critical insight you're building toward: there's a phase transition at a critical coupling strength Kc where oscillators spontaneously synchronize. Finding that moment is deeply satisfying — and it's the same dynamics that make oscillator-based neural computing possible.
